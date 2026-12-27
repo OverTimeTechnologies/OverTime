@@ -9,7 +9,7 @@
 
 Building practical digital solutions through software engineering, artificial intelligence and emerging technologies.
 
-[Website](https://overtimetechnologies.vercel.app/) • [Instagram][(https://www.instagram.com/](https://www.instagram.com/ovetimetechnologies/))
+[Website](https://overtimetechnologies.vercel.app/) • [Instagram](https://www.instagram.com/ovetimetechnologies/)
 
 </div>
 
@@ -56,7 +56,7 @@ We transform ideas into meaningful technology products that help businesses and 
 
 🌐 Website: https://overtimetechnologies.vercel.app/
 
-📸 Instagram: [Add your company Instagram URL](https://www.instagram.com/ovetimetechnologies/)
+📸 Instagram: https://www.instagram.com/ovetimetechnologies/
 
 📩 For projects and collaborations, reach out through Instagram.
 
